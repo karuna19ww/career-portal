@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Add Job - Career Portal</title>
+</head>
+<body>
+
+    <h1>Post a New Job</h1>
+
+    <form method="POST" action="/add_job">
+
+        <label>Job Title:</label><br>
+        <input type="text" name="title"
+               placeholder="Enter job title" required>
+
+        <br><br>
+
+        <label>Company Name:</label><br>
+        <input type="text" name="company"
+               placeholder="Enter company name" required>
+
+        <br><br>
+
+        <label>Location:</label><br>
+        <input type="text" name="location"
+               placeholder="Enter job location" required>
+
+        <br><br>
+
+        <label>Job Description:</label><br>
+        <textarea name="description"
+                  placeholder="Enter job description"
+                  required></textarea>
+
+        <br><br>
+
+        <button type="submit">Post Job</button>
+
+    </form>
+
+    <br>
+
+    <a href="/jobs">View Available Jobs</a>
+
+    <br><br>
+
+    <a href="/">Back to Home</a>
+
+</body>
+</html>

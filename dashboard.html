@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Student Dashboard</title>
+</head>
+<body>
+
+    <h1>Welcome to Your Dashboard</h1>
+
+    <h2>My Applications</h2>
+
+    {% for app in applications %}
+
+        <h3>{{ app[0] }}</h3>
+        <p>Company: {{ app[1] }}</p>
+        <p>Location: {{ app[2] }}</p>
+        <p>Status: {{ app[3] }}</p>
+
+        <hr>
+
+    {% else %}
+
+        <p>You haven't applied for any jobs yet.</p>
+
+    {% endfor %}
+
+    <a href="/jobs">Browse More Jobs</a>
+
+    <br><br>
+
+    <a href="/logout">Logout</a>
+
+</body>
+</html>

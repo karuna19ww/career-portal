@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f5fb;
+    color: #252b42;
+    padding: 35px;
+}
+
+h1 {
+    color: #252b42;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+h2 {
+    color: #4936a8;
+    margin: 18px 0 10px;
+}
+
+h3 {
+    margin: 12px 0;
+}
+
+p {
+    color: #62677a;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+a {
+    display: inline-block;
+    color: #5946c7;
+    text-decoration: none;
+    margin: 10px 12px 10px 0;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #30218e;
+}
+
+form {
+    background: white;
+    max-width: 450px;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 22px rgba(30, 35, 80, 0.08);
+    margin: 20px 0;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #d9dbea;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #6954d2;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+button {
+    background: #5946c7;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #40309f;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e2e3ed;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    form {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #29205f, #7259d8);
+    color: white;
+    text-align: center;
+    padding: 75px 25px;
+    border-radius: 18px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 38px;
+}
+
+.hero p {
+    color: #eeeeff;
+    margin: 20px 0;
+}
+
+.main-btn, .secondary-btn {
+    padding: 13px 22px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+.main-btn {
+    background: white;
+    color: #4936a8;
+}
+
+.secondary-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.features {
+    text-align: center;
+    margin: 55px 0;
+}
+
+.feature-card {
+    display: inline-block;
+    background: white;
+    width: 260px;
+    padding: 25px;
+    margin: 12px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    vertical-align: top;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+}

@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Career Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Welcome Back!</h1>
+    <p>Login to explore career opportunities.</p>
+
+    <form method="POST" action="/login">
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password"
+               placeholder="Enter your password" required>
+
+        <button type="submit">Login</button>
+
+        <p>Don't have an account?
+            <a href="/register">Register here</a>
+        </p>
+
+    </form>
+
+    <a href="/">Back to Home</a>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Available Jobs</title>
+</head>
+<body>
+
+    <h1>Available Jobs</h1>
+
+    {% for job in jobs %}
+
+        <h2>{{ job[1] }}</h2>
+
+        <p>Company: {{ job[2] }}</p>
+        <p>Location: {{ job[3] }}</p>
+        <p>Description: {{ job[4] }}</p>
+
+        {% if session.get('user_id') %}
+            <form method="POST" action="/apply/{{ job[0] }}">
+                <button type="submit">Apply Now</button>
+            </form>
+        {% else %}
+            <a href="/login">Login to Apply</a>
+        {% endif %}
+
+        <hr>
+
+    {% else %}
+
+        <p>No jobs available currently.</p>
+
+    {% endfor %}
+
+</body>
+</html>
